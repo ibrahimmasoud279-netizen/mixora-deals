@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-12-05",
+  "deals": [
+    {
+      "name": "حذاء أديداس لايت ريسر 4.0",
+      "price": "2,446 جنيه",
+      "oldPrice": "4,169 جنيه",
+      "link": "https://www.amazon.eg/dp/B0G2YBQYVY?tag=mixorabuy-21",
+      "image": "https://m.media-amazon.com/images/I/61ARTMVU8HL._AC_SL1500_.jpg"
+    },
+    {
+      "name": "سماعات شاومي ريدمي بودز 8 أكتيف",
+      "price": "899 جنيه",
+      "oldPrice": "1,799 جنيه",
+      "link": "https://www.amazon.eg/dp/B08N5WP9NP?tag=mixorabuy-21",
+      "image": "https://m.media-amazon.com/images/I/614FdOAx7NL._AC_SL1500_.jpg"
+    },
+    {
+      "name": "باور بانك ماتريكس S20 ‏20,000 مللي أمبير",
+      "price": "699 جنيه",
+      "oldPrice": "799 جنيه",
+      "link": "https://www.amazon.eg/dp/B0F4DGMV1X?tag=mixorabuy-21",
+      "image": "https://m.media-amazon.com/images/I/513oecPK1JL._AC_SL1364_.jpg"
+    }
+  ]
+}
